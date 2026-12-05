@@ -21,6 +21,6 @@ jobs:
 
     - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
     - name: PHP-CS-Fixer
-      uses: docker://oskarstark/php-cs-fixer-ga:latest@sha256:ed1747b161640445dbbb41744a0c51b6e4e61af4e4bdc285242a6ad60e730dd7
+      uses: docker://oskarstark/php-cs-fixer-ga:latest@sha256:794791512a2d7b1499fa3eee0a1c82a8c8b0edb1d29fbdac967900fe3e363b98
       with:
         args: . --diff --dry-run
